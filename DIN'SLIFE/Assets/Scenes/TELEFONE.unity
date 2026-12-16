@@ -448,8 +448,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -1183179350086764136, guid: 5337042e70a2ffb4187438ddd6fbe220, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -2611,8 +2611,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1afe90228cbe85742ac3b4e243fcc708, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StatusAppCelular
-  botaoApp: {fileID: 0}
-  telaInicial: {fileID: 3160324}
 --- !u!114 &668990668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6042,7 +6040,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Status
+  m_text: STATUS
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
